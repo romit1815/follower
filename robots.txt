@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://follower.fbviddl.com/sitemap.xml
+Sitemap: https://facebook-follower-counter.fbviddl.com/sitemap.xml
